@@ -1,0 +1,46 @@
+---
+title: "Sarek Soulscapes"
+filters:
+   - lightbox
+lightbox: auto
+---
+
+## Solo exhibition at Muyō, Helsinki
+
+**27 February – 10 April 2027** 
+
+*Sarek Soulscapes* brings together 14 black-and-white analogue photographs made during a nine-day solo trek through Sarek National Park in northern Sweden in September 2026.
+
+Rooted in the experience of solo hiking, the series explores solitude, self-reflection and the relationship between our inner and outer worlds.
+
+The exhibition is supported by [Finnfoto](https://finnfoto.fi/) (The Central Association of Finnish Photographic Organizations).  
+
+::: {layout-ncol="2"}
+![](static/sareksoulscapes/1.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/2.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/3.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/4.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/5.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/6.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/7.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/8.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/9.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/10.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/11.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/12.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/13.jpg){group="elsewhere"}
+
+![](static/sareksoulscapes/14.jpg){group="elsewhere"}
+:::

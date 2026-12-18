@@ -6,12 +6,8 @@ website:
   title: "Jesse Harrison Artwork"
   navbar:
     left:
-      - text: Photography
-        href: photography.qmd
-      - text: Kintsugi & gintsugi
-        href: kintsugi.qmd
-      - text: Words
-        href: words.qmd
+      - text: Sarek Soulscapes (2027)
+        href: sareksoulscapes.qmd
 
 format:
   html:

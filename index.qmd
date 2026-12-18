@@ -4,7 +4,7 @@ project:
   output-dir: docs
 
 title: "Jesse Harrison Artwork"
-description: "Visuals, Words, Kintsugi Repairs"
+description: "Analogue Nature Photography"
 image: static/prof_pic.jpg
 about: 
   template: trestles
@@ -14,39 +14,49 @@ about:
     - text: Contact me
       href: mailto:info@jesse-harrison.com
     - text: Follow me on Instagram
-      href: http://instagram.com/jesseharrisonart/
+      href: https://instagram.com/jesseharrisonart/
 ---
 
 #### **Biography**
 
-I work as a freelance artist with a focus on nature photography, traditional kintsugi / gintsugi repairs and short poems. My art is mostly inspired by my interest in hiking, music and tea.
+Jesse Harrison is a Finnish-Canadian photographer whose interest in photography and the outdoors spans more than two decades. Over time, he has developed an affinity for solo hiking, often in remote areas with limited infrastructure.
+
+Outside photography, Jesse works as a [group lead in high-performance computing at CSC](https://www.csc.fi/) and has an academic background in environmental science.
 
 ------------------------------------------------------------------------
 
-#### **Photography**
+#### **Recent work**
 
-My photos are available as Alu-Dibond prints. For quotes, please email me.
+**Sarek Soulscapes (2027)**
 
-**Photo awards**
+A series of 14 black-and-white analogue photographs made during a nine-day solo trek through Sarek National Park in northern Sweden.
+
+[Explore the series](https://www.jesse-harrison.com/sareksoulscapes.html)
+
+------------------------------------------------------------------------
+
+#### **Exhibitions**
 
 <small>
 
--   **2018:** [Fine Art Photography Awards](https://fineartphotoawards.com/), Landscape Nominee
--   **2017:** [MonoVisions](https://monovisionsawards.com/), Honourable Mention
--   **2015:** [Scottish Landscape Photographer of the Year](https://slpoty.co.uk/), John Muir Trust Wild Places Prize
+-   **2027:** Sarek Soulscapes, supported by [Finnfoto](https://finnfoto.fi/)
+
+</small>
+
+#### **Photo awards**
+
+<small>
+
+-   **2018:** [Fine Art Photography Awards](https://fineartphotoawards.com/) — Landscape Nominee
+-   **2017:** [MonoVisions](https://monovisionsawards.com/) — Honourable Mention
+-   **2015:** [Scottish Landscape Photographer of the Year](https://slpoty.co.uk/) — John Muir Trust Wild Places Prize
 
 </small>
 
 ------------------------------------------------------------------------
 
-#### **Kintsugi / gintsugi repairs**
+#### **Print enquiries**
 
-Repairs are available upon request. I only use natural, food-safe raw materials (urushi, tonoko, gold and silver). When requesting a quote, please also send me photos of the broken item(s).
-
-------------------------------------------------------------------------
-
-#### **Further details**
-
-Aside from art, I work as a Senior Data Scientist and Project Manager at [CSC - IT Center for Science](https://www.csc.fi/en/). More on this on [my other website](https://jessepharrison.github.io/).
+For enquiries about photographic prints, [please get in touch](mailto:info@jesse-harrison.com).
 
 ------------------------------------------------------------------------
